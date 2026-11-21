@@ -1,6 +1,6 @@
 # Command Search demo captures
 
-Captured 2026-11-21 from integrated commit `03bf7277d` on upstream `f499b24d4`, with Command Search enabled by default. All captures use offline demo mode and synthetic inventory and environment fixtures. These are native viewer captures. Run `capture.ps1` from the parent workspace to reproduce them.
+Captured 2026-11-21 from integrated commit `03bf7277d` on upstream `f499b24d4`, with Command Search enabled by default. All captures use offline demo mode and synthetic inventory and environment fixtures. These are native viewer captures. The Command Search demo scenarios are documented in [docs/TESTING.md](https://github.com/jumpinmimi/Aurora-Viewer/blob/feat/command-search/docs/TESTING.md).
 
 | Scenario | Search | Outcome |
 | --- | --- | --- |
@@ -15,4 +15,4 @@ Captured 2026-11-21 from integrated commit `03bf7277d` on upstream `f499b24d4`, 
 | Legacy bars | ![Legacy bars palette](08-legacy.png) | Same menu result |
 | French, high contrast, 150% text | ![French palette](09-french.png) | Translated command search |
 
-These are offline demonstrations, including teleport confirmation and map selection. Human feature validation is recorded in PR #4512.
+These are offline demonstrations, including teleport confirmation and map selection. Human feature validation is recorded in [PR #4512](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/4512).
